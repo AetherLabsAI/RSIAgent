@@ -70,8 +70,8 @@ https://github.com/user-attachments/assets/b939a9c2-4acb-4c30-b72e-18bab646529c
 
 [![RSIAgent framework: parallel Broad Recursive Self-exploration, sequential Deep Recursive Self-exploration, and test-time reuse of frozen memory, illustrated with FreeCAD.](docs/assets/framework.png)](docs/assets/framework.png)
 
-*The paper's original framework figure, illustrated with a FreeCAD task. Broad
-experience is progressively refined into targeted memory, then frozen for reuse.
+*The FreeCAD example shows how memory evolves through broad and deep
+exploration. The actor agent reuses the frozen memory for downstream tasks.
 Click the figure for full resolution. [Figure provenance](docs/PAPER.md#figure-provenance).*
 
 <a id="method"></a>

@@ -12,7 +12,7 @@ The 50-page PDF mirror was supplied by the authors on September 15, 2026, and is
 distributed byte-for-byte as received. It preserves the original pdfTeX output;
 no recompilation or formatting changes were made for GitHub.
 
-The method text and framework figure were read from a clean local checkout at
+The method text was read from a clean local checkout at
 revision `6e36cb432ddda99f8cc60a8af74d72b1a9b693d5` on September 13, 2026.
 The main results and reporting scope were updated from local manuscript revision
 `8c8d6006e6da2b0670bcd8f45d6428d047102afc` on September 14, 2026.
@@ -35,20 +35,19 @@ Exploration, Incomplete Verification, and Unreliable Memory Consolidation sectio
 
 ## Figure provenance
 
-[The README framework image](assets/framework.png) is a faithful PNG rendering
-of `assets/ExRSI_framework.pdf` at the original method revision above. This is the
-figure labeled `fig:rsi-framework` in `main.tex`, which illustrates the method with a
-FreeCAD task. Its original labels, artwork, and layout are preserved.
+[The README framework image](assets/framework.png) is Figure 2 of the revised
+manuscript (`fig:rsi-framework`), rendered from
+`assets/exrsi-framework-evolving-memory.pdf`. The FreeCAD example shows how
+memory evolves across exploration rounds and is frozen for downstream use.
 
 Source PDF SHA-256:
 
 ```text
-eb33267920acabbf1706247b4f91e501d3847ef4dae28ff954cc3ea9fce7f452
+d53e8cd155dbd55ad912de107e335437a8334950a9df2afedf1a534a336d3326
 ```
 
-The single PDF page was rendered with PyMuPDF 1.28.2, a scale factor of
-`2400 / page.rect.width`, and `alpha=False`. The PDF is not bundled; the README
-links to the full-resolution PNG stored in this repository.
+The single-page PDF was rendered on a white background with pypdfium2 5.7.0
+at 2,400 × 1,575 pixels. The README links to the full-resolution PNG.
 
 ## Reported results and scope
 
